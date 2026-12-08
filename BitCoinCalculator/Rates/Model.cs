@@ -1,6 +1,6 @@
 namespace BitCoinCalculator
 {
-    // ----- Bitcoin: your app's shape -----
+    // ----- Bitcoin -----
     public class BitCoinRates
     {
         public cpi cpi { get; set; }
@@ -31,7 +31,7 @@ namespace BitCoinCalculator
         public float rate_float { get; set; }
     }
 
-    // ----- Dogecoin: your app's shape -----
+    // ----- Dogecoin -----
     public class DogeCoinRates
     {
         public dpi dpi { get; set; }
@@ -48,7 +48,7 @@ namespace BitCoinCalculator
 
 
 
-    // ----- CoinGecko responses -----
+    // ----- CoinGecko vastsed -----
     // {"bitcoin":{"usd":..,"eur":..,"rub":..}}
     public class CoinGeckoBitcoinResponse
     {
